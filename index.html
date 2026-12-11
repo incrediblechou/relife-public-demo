@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>人生再版 | RE-LIFE</title><link rel="stylesheet" href="style.css"></head><body><div id="game">
+<div id="viewport" aria-label="考试院三维画面"></div>
+<header id="bar"><span class="brand">RE-LIFE</span><span id="progress"></span><div class="audio-switches" aria-label="声音设置">
+<button data-do="audio:music" type="button" role="switch" aria-checked="true" aria-keyshortcuts="M">音乐<span class="switch-dot" aria-hidden="true"></span><small aria-hidden="true">ON</small></button>
+<button data-do="audio:effects" type="button" role="switch" aria-checked="true" aria-keyshortcuts="N">音效<span class="switch-dot" aria-hidden="true"></span><small aria-hidden="true">ON</small></button>
+</div></header>
+<button id="market-mini" aria-label="展开拍卖" hidden><span class="mini-heading"><strong id="mini-title"></strong><small id="mini-round"></small></span><span class="mini-quote"><strong id="mini-price"></strong><span aria-hidden="true">展开 ↗</span></span><span id="mini-line" aria-live="polite"></span></button>
+<main id="ui"></main></div><dialog id="overlay" aria-label="拍卖详情"></dialog>
+<script src="catalog.js"></script><script src="app.js"></script></body></html>
